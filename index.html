@@ -1081,12 +1081,12 @@ const ITEMS = [
     name:'Standardized Device Fleet & Refresh Cycle',
     question:'Are employee laptops replaced on a regular schedule (every few years), or do people keep using the same computer until it breaks?',
     options:[
-      { status:'full',    label:'Fully Implemented',     desc:'Yes — every laptop is replaced on a set schedule, and nothing in use is older than 3 years.' },
-      { status:'partial', label:'Partially Implemented', desc:'Somewhat — we have a plan, but some laptops are older than 3 years or only get replaced when they break.' },
+      { status:'full',    label:'Fully Implemented',     desc:'Yes — every laptop is replaced on a set schedule, and nothing in use is older than 4 years.' },
+      { status:'partial', label:'Partially Implemented', desc:'Somewhat — we have a plan, but some laptops are older than 4 years or only get replaced when they break.' },
       { status:'none',    label:'Not Implemented',       desc:'No — laptops are only replaced when they die, so we have a mix of old and new equipment with no real schedule.' },
     ],
-    why:'Hardware older than 3 years introduces firmware/TPM gaps for modern security features, increases support ticket volume, and degrades employee productivity. Standardization reduces support complexity.',
-    geek:'Refers to a standardized hardware fleet with a max 3-year refresh cycle, ensuring firmware/TPM compatibility with modern security features (e.g., Windows 11 hardware requirements).' },
+    why:'Hardware older than 4 years introduces firmware/TPM gaps for modern security features, increases support ticket volume, and degrades employee productivity. Standardization reduces support complexity.',
+    geek:'Refers to a standardized hardware fleet with a max 4-year refresh cycle, ensuring firmware/TPM compatibility with modern security features (e.g., Windows 11 hardware requirements).' },
 
   { id:'edr', cat:'device', importance:'Critical', weight:3,
     name:'Endpoint Detection & Response',
@@ -1102,7 +1102,7 @@ const ITEMS = [
   // NETWORK
   { id:'network', cat:'network', importance:'High', weight:2,
     name:'Managed Network Hardware with VLAN Segmentation',
-    question:'If a guest\'s laptop or a smart printer on your network got infected, could that infection spread to your core business systems?',
+    question:'If a guest\'s laptop or a printer on your network got infected, could that infection spread to your core business systems?',
     options:[
       { status:'full',    label:'Fully Implemented',     desc:'No — our network is divided into separate lanes (corporate, guest, printers, phones), so a problem in one area can\'t spread to the others.' },
       { status:'partial', label:'Partially Implemented', desc:'Somewhat — some separation exists, but not everything is divided cleanly.' },
@@ -1138,8 +1138,8 @@ const ITEMS = [
     question:'Are your office printers managed and monitored remotely by IT, or are they just sitting on the network as an open door for anyone to find?',
     options:[
       { status:'full',    label:'Fully Implemented',     desc:'Managed — printers are controlled through a secure cloud service, and new employees automatically get the right printers set up without IT manually configuring each one.' },
-      { status:'partial', label:'Partially Implemented', desc:'Somewhat — some printers are managed this way, but others are still set up the old way.' },
-      { status:'none',    label:'Not Implemented',       desc:'Open door — printers sit directly on the network with outdated software and no central oversight, which hackers commonly target.' },
+      { status:'partial', label:'Partially Implemented', desc:'Somewhat. Some printers are managed this way, but others are manually added.' },
+      { status:'none',    label:'Not Implemented',       desc:'Open door. We add the printer that someone needs when they need it, with no central oversight, which hackers commonly target.' },
     ],
     why:'Legacy network-attached printers are a frequently exploited attack vector — typically running outdated firmware. Cloud print management removes printers from direct network exposure and centralizes access governance.',
     geek:'Refers to cloud print management (e.g., Microsoft Universal Print, PaperCut Hive) replacing a local print server or directly network-exposed printers. Auto-provisions printers for new employees during onboarding — no manual mapping required.' },
