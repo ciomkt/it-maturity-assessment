@@ -259,7 +259,7 @@
         form: a.form, page_url: location.href.split('#')[0],
         email: s.lead.email, first_name: s.lead.first_name, last_name: s.lead.last_name,
         company: s.lead.company, phone: null, details: lines.join('\n'),
-        assessment: a.key, status: 'completed', computers: s.lead.computers,
+        assessment: a.key, assessment_name: a.form.replace('Self-Assessment - ', ''), status: 'completed', computers: s.lead.computers,
         score: pct, level: levelLabel(a, lv), report_url: reportUrl
       };
     }
