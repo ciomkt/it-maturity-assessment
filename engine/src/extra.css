@@ -3,10 +3,14 @@
 #cio-assessment .cio-opt .lbl{display:flex;flex-direction:column;gap:3px}
 #cio-assessment .cio-opt .lbl b{color:var(--navy);font-size:16px}
 #cio-assessment .cio-opt .lbl .desc{font-size:14px;color:var(--muted)}
-#cio-assessment details.cio-why{margin-top:14px;font-size:14px;color:var(--muted)}
-#cio-assessment details.cio-why summary{cursor:pointer;color:var(--blue);font-weight:600}
-#cio-assessment details.cio-why p{margin:8px 0 0}
+#cio-assessment .cio-opt{white-space:normal!important;height:auto!important;min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal;text-transform:none;letter-spacing:normal;font-family:inherit}
+#cio-assessment .cio-opt .lbl{min-width:0;flex:1 1 auto;white-space:normal}
+#cio-assessment .cio-opts,#cio-assessment .cio-card{min-width:0;max-width:100%}
+#cio-assessment .cio-why{margin-top:16px;padding:12px 14px;border-left:3px solid var(--blue);background:var(--soft);border-radius:0 10px 10px 0;font-size:14px;color:var(--muted)}
+#cio-assessment .cio-why b{display:block;color:var(--blue);font-weight:700;margin:0 0 4px}
+#cio-assessment .cio-why p{margin:0}
 #cio-assessment a{color:var(--blue)}
 #cio-assessment .cio-cta a.cio-btn{color:var(--navy)}
 #cio-assessment .cio-cta span{color:#fff}
 #cio-assessment .cio-actions .cio-fine{margin-top:0}
+#cio-assessment .cio-btn,#cio-assessment .cio-unsure{text-transform:none;letter-spacing:normal;font-family:inherit}

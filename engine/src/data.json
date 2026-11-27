@@ -1371,7 +1371,7 @@
     "name": "Low Reactive Ticket Rate",
     "w": 2,
     "q": "How often do employees run into IT problems that need a help ticket — rarely, occasionally, or constantly?",
-    "why": "Ticket volume is a direct proxy for infrastructure health and IT posture. High ticket rates signal aging hardware, poor onboarding, or reactive management. Low rates reflect environments designed and maintained proactively. Scored as a range: ≤0.25 = excellent, 0.25–0.5 = target, >0.5 = at risk.",
+    "why": "Ticket volume is a direct proxy for infrastructure health and IT posture. High ticket rates signal aging hardware, poor onboarding, or reactive management. Low rates reflect environments designed and maintained proactively.",
     "opts": [
      [
       "Excellent",

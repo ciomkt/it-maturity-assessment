@@ -175,7 +175,7 @@
           [el('span', { class: 'dot' }), label]);
       }));
       var unsure = el('button', { type: 'button', class: 'cio-unsure' + (cur && cur.unsure ? ' sel' : ''), text: 'Not sure', onclick: function () { pick({ idx: -1, pts: 0, unsure: true }); } });
-      var why = q.why ? el('details', { class: 'cio-why' }, [el('summary', { text: 'Why this matters' }), el('p', { text: q.why })]) : null;
+      var why = q.why ? el('div', { class: 'cio-why' }, [el('b', { text: 'Why this matters' }), el('p', { text: q.why })]) : null;
       show(el('div', { class: 'cio-card' }, [
         el('div', { class: 'cio-step' }, [el('span', { text: 'Question ' + (i + 1) + ' of ' + n }), el('span', { class: 'cio-cat', text: a.categories[q.cat] })]),
         el('div', { class: 'cio-progress' }, [el('i', { style: 'width:' + Math.round(i / n * 100) + '%' })]),
