@@ -10,31 +10,43 @@
   "levels": [
    {
     "min": 0,
-    "name": "Foundations",
+    "name": "Level 1 · At Risk",
     "page": "/ai-readiness-results-foundations-level/",
     "summary": "You're at the start of the AI journey. The biggest wins now come from building the foundation that makes AI work: organized data, standard cloud tools, documented processes and a secure environment.",
     "focus": [
      "Get company data out of personal devices and local servers and into a structured, secured cloud",
-     "Standardize on Microsoft 365 and use it fully before adding AI tools",
+     "Standardize on Microsoft 365 or Google Workspace and use it fully before adding AI tools",
      "Name one owner for AI and automation, even part-time",
      "Write down the 5 processes your team repeats most"
     ]
    },
    {
-    "min": 34,
-    "name": "Developing",
+    "min": 40,
+    "name": "Level 2 · Developing",
+    "page": "/ai-readiness-results-developing-level/",
+    "summary": "Part of the foundation is in place: some data lives in the cloud and a few people are trying AI tools on their own. The next step is organizing your data, naming an owner and picking your first real use cases.",
+    "focus": [
+     "Finish moving files into Microsoft 365 or Google Workspace with clear permissions",
+     "Name one owner for AI and automation",
+     "Approve one business-grade AI tool and write a short usage policy",
+     "Document the 5 processes your team repeats most"
+    ]
+   },
+   {
+    "min": 60,
+    "name": "Level 3 · Managed",
     "page": "/ai-readiness-results-developing-level/",
     "summary": "You have a solid foundation. The next step is connecting systems, cleaning up data and moving from scattered experiments to a short list of AI use cases with clear owners and results.",
     "focus": [
      "Pick 2–3 high-value use cases and pilot them with real licenses",
      "Set data-quality and access rules so AI tools only see what they should",
-     "Automate approvals and hand-offs with Power Automate",
-     "Give staff structured training on Copilot and your approved tools"
+     "Automate approvals and hand-offs with Power Automate or similar tools",
+     "Give staff structured training on Copilot, Gemini or your approved tools"
     ]
    },
    {
-    "min": 67,
-    "name": "AI-Ready",
+    "min": 80,
+    "name": "Level 4 · Optimized",
     "page": "/ai-readiness-results-ai-ready-level/",
     "summary": "Your systems, data and people are ready to put AI to work for measurable results. The focus now is scaling what works, governing it, and measuring the return.",
     "focus": [
@@ -157,7 +169,7 @@
       1
      ],
      [
-      "Microsoft 365 / SharePoint with some structure",
+      "Microsoft 365 or Google Workspace, with some structure",
       2
      ],
      [
@@ -165,34 +177,34 @@
       3
      ]
     ],
-    "fix": "Move files into SharePoint/OneDrive with a clear folder and permission structure. AI assistants like Copilot can only use data that lives there."
+    "fix": "Move files into SharePoint/OneDrive or Google Drive with a clear folder and permission structure. AI assistants like Copilot and Gemini can only use data that lives there."
    },
    {
     "cat": 2,
-    "q": "Which Microsoft 365 apps does your team use every day?",
+    "q": "How much of Microsoft 365 or Google Workspace does your team use every day?",
     "opts": [
      [
-      "Mainly Outlook and Word",
+      "Mainly email and documents",
       0
      ],
      [
-      "Outlook, Excel and Teams",
+      "Email, spreadsheets and chat/meetings (Teams or Google Chat/Meet)",
       1
      ],
      [
-      "The full suite plus SharePoint or OneDrive",
+      "The full suite plus shared drives (SharePoint/OneDrive or Google Drive)",
       2
      ],
      [
-      "The full ecosystem (Teams, SharePoint, Power BI, Copilot-ready)",
+      "The full ecosystem, including reporting and AI assistants (Power BI, Copilot, Gemini)",
       3
      ]
     ],
-    "fix": "Most companies already pay for tools they don't use. A licensing and adoption review often finds Teams, SharePoint and Power BI wins at no extra cost."
+    "fix": "Most companies already pay for tools they don't use. A licensing and adoption review often finds quick wins in chat, shared drives and reporting at no extra cost."
    },
    {
     "cat": 2,
-    "q": "Have you automated any workflows (Power Automate, Teams bots, etc.)?",
+    "q": "Have you automated any workflows (Power Automate, Google AppSheet, Zapier, etc.)?",
     "opts": [
      [
       "None",
@@ -215,7 +227,7 @@
    },
    {
     "cat": 2,
-    "q": "Do employees use AI tools like Copilot or ChatGPT today?",
+    "q": "Do employees use AI tools like Copilot, Gemini or ChatGPT today?",
     "opts": [
      [
       "No exposure yet",
@@ -295,7 +307,7 @@
   "levels": [
    {
     "min": 0,
-    "name": "Reactive",
+    "name": "Level 1 · At Risk",
     "page": "/cybersecurity-readiness-results-reactive-level/",
     "summary": "You have some basic protection, but important gaps leave the business exposed to downtime, data loss and ransomware. The fundamentals below will cut your risk the fastest.",
     "focus": [
@@ -306,8 +318,20 @@
     ]
    },
    {
-    "min": 34,
-    "name": "Managed",
+    "min": 40,
+    "name": "Level 2 · Developing",
+    "page": "/cybersecurity-readiness-results-managed-level/",
+    "summary": "Some important protections are in place, but gaps in logins, backups or monitoring still leave the business exposed. Closing them is usually quick and affordable.",
+    "focus": [
+     "Enforce MFA on every account, with no exceptions",
+     "Move to managed endpoint protection (EDR) on every device",
+     "Back up email, files and servers to an isolated copy and test a restore",
+     "Remove shared accounts and review who has admin rights"
+    ]
+   },
+   {
+    "min": 60,
+    "name": "Level 3 · Managed",
     "page": "/cybersecurity-readiness-results-managed-level/",
     "summary": "Many core controls are in place. The next step is visibility and response: knowing when something is wrong, testing your recovery, and preparing your people.",
     "focus": [
@@ -318,8 +342,8 @@
     ]
    },
    {
-    "min": 67,
-    "name": "Proactive",
+    "min": 80,
+    "name": "Level 4 · Optimized",
     "page": "/cybersecurity-readiness-results-proactive-level/",
     "summary": "You have strong controls, visibility and awareness. The focus now is keeping it that way through regular testing, reporting and continuous improvement.",
     "focus": [
@@ -473,7 +497,7 @@
       3
      ]
     ],
-    "fix": "Back up Microsoft 365 and servers to an isolated cloud copy, and test a restore every quarter. Untested backups often fail when you need them."
+    "fix": "Back up Microsoft 365 or Google Workspace and your servers to an isolated cloud copy, and test a restore every quarter. Untested backups often fail when you need them."
    },
    {
     "cat": 2,
@@ -496,7 +520,7 @@
       3
      ]
     ],
-    "fix": "Turn on full-disk encryption for all laptops and DLP rules for sensitive data in Microsoft 365."
+    "fix": "Turn on full-disk encryption for all laptops and DLP rules for sensitive data in Microsoft 365 or Google Workspace."
    },
    {
     "cat": 3,
@@ -577,11 +601,10 @@
   "intro": "Find out how much technical debt may be affecting your business and where your biggest technology risks are. 10 quick questions, about 3 minutes. You get your score, your level and a prioritized action list at the end, plus a copy by email.",
   "scoreLabel": "Technology Health Score",
   "higherIsBetter": true,
-  "levelSuffix": " Technical Debt",
   "levels": [
    {
     "min": 0,
-    "name": "High",
+    "name": "Level 1 · At Risk",
     "page": "/technical-debt-results-high-level/",
     "summary": "Several parts of your technology may be creating real operational, security or business risk. The goal isn't to replace everything at once. It's to fix the most urgent risks first, in the right order.",
     "focus": [
@@ -592,8 +615,20 @@
     ]
    },
    {
-    "min": 34,
-    "name": "Moderate",
+    "min": 40,
+    "name": "Level 2 · Developing",
+    "page": "/technical-debt-results-moderate-level/",
+    "summary": "Several parts of your technology are aging or depend on one or two people. Nothing may be on fire today, but the risk and the cost grow every year it waits.",
+    "focus": [
+     "Verify backups and test a restore",
+     "Inventory hardware and software with end-of-support dates",
+     "Document the network, vendors and admin access",
+     "Set a 4-year device replacement cycle and budget for it"
+    ]
+   },
+   {
+    "min": 60,
+    "name": "Level 3 · Managed",
     "page": "/technical-debt-results-moderate-level/",
     "summary": "Some areas work well while others are adding risk, inefficiency or cost. A phased plan will keep debt from growing as the business grows.",
     "focus": [
@@ -604,12 +639,12 @@
     ]
    },
    {
-    "min": 67,
-    "name": "Low",
+    "min": 80,
+    "name": "Level 4 · Optimized",
     "page": "/technical-debt-results-low-level/",
     "summary": "Your technology is generally current, well-maintained and proactively managed. Staying there takes ongoing attention and planned refresh cycles.",
     "focus": [
-     "Keep a 3-year hardware and software refresh plan",
+     "Keep a 4-year hardware refresh plan and track software end-of-support dates",
      "Review IT strategy annually with leadership",
      "Keep testing backups and security controls",
      "Keep documentation current as systems change"
@@ -632,11 +667,11 @@
      ],
      [
       "Mostly 3–5 years old, some slowing down",
-      2
+      1.5
      ],
      [
       "Several are 5–7 years old and cause regular frustration",
-      1
+      0.5
      ],
      [
       "Many are over 7 years old or unsupported",
@@ -655,11 +690,11 @@
      ],
      [
       "Updates happen, but not on a schedule",
-      2
+      1.5
      ],
      [
       "Only when something breaks",
-      1
+      0.5
      ],
      [
       "We're not sure what's patched or when",
@@ -678,11 +713,11 @@
      ],
      [
       "Maybe one or two, and we have a plan",
-      2
+      1.5
      ],
      [
       "Yes, some legacy systems we haven't replaced",
-      1
+      0.5
      ],
      [
       "Yes, and we're not sure what's still supported",
@@ -701,11 +736,11 @@
      ],
      [
       "Backups exist but aren't tested; the plan is informal",
-      2
+      1.5
      ],
      [
       "Backups are inconsistent; some data may not be covered",
-      1
+      0.5
      ],
      [
       "No formal backup, or it's never been verified",
@@ -724,11 +759,11 @@
      ],
      [
       "Partly documented; some of it relies on memory",
-      2
+      1.5
      ],
      [
       "Minimal; knowledge lives with one or two people",
-      1
+      0.5
      ],
      [
       "Little to none; if a key person left, we'd be stuck",
@@ -747,11 +782,11 @@
      ],
      [
       "We have a provider but mostly call when something breaks",
-      2
+      1.5
      ],
      [
       "Someone whose main job isn't IT handles it",
-      1
+      0.5
      ],
      [
       "We figure it out ourselves",
@@ -770,11 +805,11 @@
      ],
      [
       "Basic antivirus and firewall; MFA on some systems",
-      2
+      1.5
      ],
      [
       "Antivirus only, or unsure what's deployed",
-      1
+      0.5
      ],
      [
       "No formal security tools or review",
@@ -793,11 +828,11 @@
      ],
      [
       "Password manager for some, MFA on some, informal offboarding",
-      2
+      1.5
      ],
      [
       "Shared passwords are common; MFA rarely used",
-      1
+      0.5
      ],
      [
       "Passwords shared freely; former employees may still have access",
@@ -816,11 +851,11 @@
      ],
      [
       "Mix of cloud and aging on-site servers",
-      2
+      1.5
      ],
      [
       "Mainly on-site servers not reviewed in years",
-      1
+      0.5
      ],
      [
       "We're not sure how it's hosted or who owns it",
@@ -839,11 +874,11 @@
      ],
      [
       "1–2 years ago; we know we're overdue",
-      2
+      1.5
      ],
      [
       "3+ years ago, or only after an incident",
-      1
+      0.5
      ],
      [
       "Never",
@@ -865,7 +900,7 @@
   "levels": [
    {
     "min": 0,
-    "name": "Level 1 · Reactive",
+    "name": "Level 1 · At Risk",
     "summary": "IT mostly reacts to problems. Key security controls and standards are missing, which means more downtime, more risk and higher hidden costs.",
     "focus": [
      "Close the security basics: MFA, conditional access, no local admin",
@@ -876,13 +911,13 @@
    },
    {
     "min": 40,
-    "name": "Level 2 · Stabilized",
+    "name": "Level 2 · Developing",
     "summary": "The basics are in place, but standards are uneven. Closing the gaps below will cut tickets, risk and surprise costs.",
     "focus": [
      "Finish the security controls that are only partial",
      "Set hardware standards and a replacement cycle",
      "Segment the network and add backup internet",
-     "Upgrade licensing to Business Premium/E3 for security features"
+     "Move to a Microsoft 365 or Google Workspace plan that includes the security features"
     ]
    },
    {
@@ -939,19 +974,19 @@
       "No — sensitive data could leave the company and nobody would know."
      ]
     ],
-    "fix": "Turn on DLP policies in Microsoft 365 for client, financial and personal data."
+    "fix": "Turn on DLP policies in Microsoft 365 or Google Workspace for client, financial and personal data."
    },
    {
     "cat": 0,
     "name": "Conditional Access Policy",
     "w": 3,
-    "q": "Can employees only log in from approved devices, or could someone log in from any laptop or phone using just a password?",
+    "q": "Does every login need a second verification step and an approved device, or could someone log in from any laptop or phone with just a password?",
     "why": "Without Conditional Access, stolen credentials alone can compromise your entire environment. This is a foundational Zero Trust control required by most cyber liability insurers.",
     "opts": [
      [
       "Fully Implemented",
       3,
-      "No — every login requires a second verification step (such as a phone approval), and access is only allowed from devices that have been approved and secured."
+      "Yes — every login requires a second verification step (such as a phone approval), and access is only allowed from devices that have been approved and secured."
      ],
      [
       "Partially Implemented",
@@ -961,7 +996,7 @@
      [
       "Not Implemented",
       0,
-      "Yes — an employee could access their work email from a home computer, personal phone, or other device using only their password."
+      "No — an employee could access their work email from a home computer, personal phone, or other device using only their password."
      ]
     ],
     "fix": "Enforce Conditional Access so only trusted users on trusted devices can sign in."
@@ -1145,13 +1180,13 @@
     "cat": 2,
     "name": "Managed Network Hardware with VLAN Segmentation",
     "w": 2,
-    "q": "If a guest's laptop or a printer on your network got infected, could that infection spread to your core business systems?",
+    "q": "Is your network separated so that if a guest's laptop or a printer got infected, the infection couldn't spread to your core business systems?",
     "why": "A single-vendor managed stack provides centralized visibility and consistent policy enforcement. VLANs contain lateral movement — a compromised IoT or guest device cannot reach corporate systems.",
     "opts": [
      [
       "Fully Implemented",
       3,
-      "No — our network is divided into separate lanes (corporate, guest, printers, phones), so a problem in one area can't spread to the others."
+      "Yes — our network is divided into separate lanes (corporate, guest, printers, phones), so a problem in one area can't spread to the others."
      ],
      [
       "Partially Implemented",
@@ -1161,7 +1196,7 @@
      [
       "Not Implemented",
       0,
-      "Yes — everything (computers, guest devices, printers) is on one shared network, so a problem anywhere could spread everywhere."
+      "No — everything (computers, guest devices, printers) is on one shared network, so a problem anywhere could spread everywhere."
      ]
     ],
     "fix": "Segment the network so a compromised guest device or printer can’t reach business data."
@@ -1196,7 +1231,7 @@
     "name": "VoIP — Cloud Phone System",
     "w": 1,
     "q": "If the office building lost power or an employee worked from home, would your phone system still work?",
-    "why": "Cloud VoIP eliminates on-premise hardware maintenance, enables full phone functionality for remote employees, and integrates natively with M365 and other collaboration platforms.",
+    "why": "Cloud VoIP eliminates on-premise hardware maintenance, enables full phone functionality for remote employees, and integrates natively with Microsoft 365, Google Workspace and other collaboration platforms.",
     "opts": [
      [
       "Fully Implemented",
@@ -1214,7 +1249,7 @@
       "No — our phones depend on equipment physically sitting in the office. If it loses power or fails, the phones go down."
      ]
     ],
-    "fix": "Move to cloud phones (e.g. Teams Phone) to cut cost and work from anywhere."
+    "fix": "Move to cloud phones (e.g. Teams Phone, Google Voice or a hosted VoIP service) to cut cost and work from anywhere."
    },
    {
     "cat": 2,
@@ -1289,14 +1324,14 @@
       "No — files are scattered across personal accounts, local drives, and random storage with no consistent control over who can access what."
      ]
     ],
-    "fix": "Centralize files in SharePoint/OneDrive with clear permissions."
+    "fix": "Centralize files in SharePoint/OneDrive or Google Drive with clear permissions."
    },
    {
     "cat": 3,
-    "name": "Microsoft 365 Business Premium Licensing",
+    "name": "Microsoft 365 / Google Workspace Licensing",
     "w": 3,
-    "q": "Are you paying for the Microsoft 365 plan that actually includes the security tools (device management, antivirus, data protection), or a cheaper plan that doesn't have them?",
-    "why": "Business Premium is the licensing prerequisite for the majority of items on this assessment. Without it, Intune MDM, Conditional Access, Defender, and Purview DLP are unavailable — making a modern security stack impossible.",
+    "q": "Are you paying for the Microsoft 365 or Google Workspace plan that actually includes the security tools (device management, antivirus, data protection), or a cheaper plan that doesn't have them?",
+    "why": "The right plan (Microsoft 365 Business Premium, or Google Workspace Enterprise) is the prerequisite for most items on this assessment. Without it, device management, conditional access, endpoint protection and data loss prevention are unavailable — making a modern security stack impossible.",
     "opts": [
      [
       "Fully Implemented",
@@ -1314,7 +1349,7 @@
       "No — we're on a cheaper plan, which means we don't have access to key security tools at all."
      ]
     ],
-    "fix": "Business Premium includes the security features (Intune, Defender, Conditional Access) most other answers depend on."
+    "fix": "Plans like Microsoft 365 Business Premium (Intune, Defender, Conditional Access) or Google Workspace Enterprise include the security features most other answers depend on."
    },
    {
     "cat": 4,

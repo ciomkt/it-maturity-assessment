@@ -10,7 +10,35 @@
 #cio-assessment .cio-why b{display:block;color:var(--blue);font-weight:700;margin:0 0 4px}
 #cio-assessment .cio-why p{margin:0}
 #cio-assessment a{color:var(--blue)}
-#cio-assessment .cio-cta a.cio-btn{color:var(--navy)}
+#cio-assessment .cio-cta a.cio-btn{color:#fff}
 #cio-assessment .cio-cta span{color:#fff}
 #cio-assessment .cio-actions .cio-fine{margin-top:0}
 #cio-assessment .cio-btn,#cio-assessment .cio-unsure{text-transform:none;letter-spacing:normal;font-family:inherit}
+#cio-assessment .cio-h,#cio-assessment .cio-h2,#cio-assessment .cio-q,#cio-assessment .cio-level-name,#cio-assessment .cio-cta h3,#cio-assessment .cio-profile h3,#cio-assessment .cio-gauge .num b{font-family:"Plus Jakarta Sans","Noto Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+#cio-assessment .cio-h{font-weight:800}
+@media (max-width:560px){#cio-assessment .cio-q{font-size:18px}#cio-assessment .cio-opt{padding:12px 14px}#cio-assessment .cio-why{font-size:13px}}
+#cio-assessment .cio-brand{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;margin:0 0 18px;border-bottom:3px solid var(--blue)}
+#cio-assessment .cio-brand img{height:38px;width:auto;display:block}
+#cio-assessment .cio-brand span{font-size:13px;color:var(--muted);font-weight:600}
+#cio-assessment .cio-scale-l span.on{color:var(--ink);font-weight:700}
+#cio-assessment .cio-profile{margin-top:28px;border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--soft)}
+#cio-assessment .cio-profile h3{margin:0 0 6px;font-size:20px;color:var(--navy)}
+#cio-assessment .cio-profile ul{list-style:none;margin:0 0 16px;padding:0}
+#cio-assessment .cio-profile li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+#cio-assessment .cio-profile li .n{font-weight:600;color:var(--ink)}
+#cio-assessment .cio-profile li.me .n{color:var(--blue)}
+#cio-assessment .cio-chip{display:inline-block;color:#fff;font-size:13px;font-weight:700;border-radius:99px;padding:3px 12px;text-decoration:none}
+#cio-assessment a.cio-chip{color:#fff}
+#cio-assessment .cio-start{font-size:14px;font-weight:700;text-decoration:none}
+#cio-assessment .cio-printonly{display:none}
+@media print{
+html.cio-printing body *{visibility:hidden!important}
+html.cio-printing #cio-assessment,html.cio-printing #cio-assessment *{visibility:visible!important}
+html.cio-printing #cio-assessment{position:absolute;left:0;top:0;width:100%}
+html.cio-printing #cio-assessment .cio-noprint{display:none!important}
+#cio-assessment .cio-printonly{display:block}
+#cio-assessment .cio-wrap{max-width:none;padding:0}
+#cio-assessment .cio-prio li,#cio-assessment .cio-bar,#cio-assessment .cio-score{break-inside:avoid}
+#cio-assessment *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{margin:14mm}
+}
